@@ -51,6 +51,4 @@ Llevo más de 5 años construyendo software empresarial de punta a punta: la bas
 
 ¿Tienes un proceso que todavía vive en Excel? Escríbeme y vemos cómo automatizarlo.
 
-<!-- Cuando tengas tu enlace, cambia TU-USUARIO y borra esta línea y la última:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-8F66D1?style=for-the-badge)](https://www.linkedin.com/in/TU-USUARIO)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-8F66D1?style=for-the-badge)](https://www.linkedin.com/in/diego-omar-pati%C3%B1o-escobar)
