@@ -12,6 +12,27 @@ Llevo más de 5 años construyendo software empresarial de punta a punta: la bas
 - 📋 Scrum Master certificado
 - 🌎 Trabajo en español e inglés
 
+## Proyecto destacado
+
+<a href="https://github.com/DiegoOmar51/QuitoGeo">
+  <img src="./quitogeo.svg" alt="QuitoGeo: entiende direcciones de Quito escritas como sea" width="100%" />
+</a>
+
+<p align="center">
+  <a href="https://github.com/DiegoOmar51/QuitoGeo">Ver el código</a> ·
+  <a href="https://github.com/DiegoOmar51/QuitoGeo/releases">Descargar el modelo</a>
+</p>
+
+## Más cosas que he construido
+
+| Proyecto | Qué resuelve | Con qué |
+| :-- | :-- | :-- |
+| 🧾 **API de facturación electrónica** | Conecta cualquier sistema con el SRI de Ecuador | .NET |
+| 📦 **Armador de pallets en 3D** | Acomoda la carga, la muestra en 3D y saca el informe en PDF y Excel | Python, Odoo, Three.js |
+| ⚖️ **Pesaje industrial** | Lee la balanza de empaque y registra el peso en el ERP | Java, JavaFX, Odoo |
+| 💳 **Pagos en línea** | Cobros con tarjeta integrados al sistema de ventas | Stripe, Placetopay |
+| 📊 **Reportes de gran volumen** | Procesos nocturnos para lo que ya no se puede exportar a mano | Python, PostgreSQL |
+
 ## Mi stack
 
 <p align="center">
@@ -32,20 +53,6 @@ Llevo más de 5 años construyendo software empresarial de punta a punta: la bas
 - **Móvil y gestión:** Android, Scrum Master
 
 </details>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,java,php,angular,ts,js,html,css,threejs,postgres,mysql,supabase,azure,git,github,linux,bash,grafana&perline=10" alt="" />
-</p>
-
-## Cosas que he construido
-
-| Proyecto | Qué resuelve | Con qué |
-| :-- | :-- | :-- |
-| 🧾 **API de facturación electrónica** | Conecta cualquier sistema con el SRI de Ecuador | .NET |
-| 📦 **Armador de pallets en 3D** | Acomoda la carga, la muestra en 3D y saca el informe en PDF y Excel | Python, Odoo, Three.js |
-| ⚖️ **Pesaje industrial** | Lee la balanza de empaque y registra el peso en el ERP | Java, JavaFX, Odoo |
-| 💳 **Pagos en línea** | Cobros con tarjeta integrados al sistema de ventas | Stripe, Placetopay |
-| 📊 **Reportes de gran volumen** | Procesos nocturnos para lo que ya no se puede exportar a mano | Python, PostgreSQL |
 
 ## Hablemos
 

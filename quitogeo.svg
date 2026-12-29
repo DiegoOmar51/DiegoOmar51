@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 344" width="1200" height="344" role="img" aria-label="QuitoGeo: separa una dirección de Quito en calle principal, código de nomenclatura y referencia">
+<style>
+text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;fill:#f4effc}
+.mono{font-family:Consolas,"SF Mono",Menlo,"DejaVu Sans Mono",monospace}
+.g{fill:#cdb2ff}.s{fill:#a99bc4}
+.k{fill:#cdb2ff;font-size:15px;font-weight:600;letter-spacing:1.5px}
+.c{animation:w 6s ease-in-out infinite}
+@keyframes w{0%,55%,100%{stroke:#3a2d58}20%{stroke:#a47be0}}
+@media (prefers-reduced-motion:reduce){.c{animation:none}}
+</style>
+<rect width="1200" height="344" rx="16" fill="#120e1c"/>
+<text x="48" y="70" font-size="40" font-weight="700">Quito<tspan class="g">Geo</tspan></text>
+<text class="s" x="48" y="104" font-size="21">La dirección como la escribes, entendida como en Quito.</text>
+<rect x="48" y="128" width="1104" height="62" rx="12" fill="#0c0914" stroke="#2a2140"/>
+<text class="mono" x="72" y="168" font-size="25">Av. Amazonas N34-56, frente al parque</text>
+<rect class="c" x="48" y="208" width="356" height="76" rx="12" fill="#1e1730" stroke="#3a2d58" stroke-width="1.5"/>
+<text class="k" x="72" y="237">CALLE PRINCIPAL</text><text x="72" y="267" font-size="23">Av. Amazonas</text>
+<rect class="c" x="422" y="208" width="356" height="76" rx="12" fill="#1e1730" stroke="#3a2d58" stroke-width="1.5" style="animation-delay:.5s"/>
+<text class="k" x="446" y="237">CÓDIGO DE NOMENCLATURA</text><text class="mono" x="446" y="267" font-size="23">N34-56</text>
+<rect class="c" x="796" y="208" width="356" height="76" rx="12" fill="#1e1730" stroke="#3a2d58" stroke-width="1.5" style="animation-delay:1s"/>
+<text class="k" x="820" y="237">REFERENCIA</text><text x="820" y="267" font-size="23">frente al parque</text>
+<text class="s" x="48" y="318" font-size="17">En fase de pruebas controladas  ·  Python  ·  PyTorch  ·  deepparse</text>
+</svg>
